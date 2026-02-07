@@ -1,0 +1,6 @@
+rust_binary(
+  name="kernel",
+  srcs=[
+    "src/main.rs",
+  ]
+)

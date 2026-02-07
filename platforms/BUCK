@@ -1,0 +1,28 @@
+# The target platforms that we need to be able to compile the kernel to
+
+platform(
+    name = "riscv64",
+    constraint_values = [
+        "prelude//cpu/constraints:riscv64",
+        "prelude//os/constraints:none"
+    ],
+    visibility = ["PUBLIC"],
+)
+
+platform(
+    name = "aarch64",
+    constraint_values = [
+        "prelude//cpu/constraints:arm64",
+        "prelude//os/constraints:none"
+    ],
+    visibility = ["PUBLIC"],
+)
+
+platform(
+    name = "x86_64",
+    constraint_values = [
+        "prelude//cpu/constraints:x86_64",
+        "prelude//os/constraints:none"
+    ],
+    visibility = ["PUBLIC"],
+)
