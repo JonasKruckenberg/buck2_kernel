@@ -1,6 +1,8 @@
 #![no_std]
 #![no_main]
 
+// placeholder no_std binary
+
 #[unsafe(no_mangle)]
 extern "C" fn _start() {
     // println!("hello world")

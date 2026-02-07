@@ -9,6 +9,8 @@ system_python_bootstrap_toolchain(
 
 system_cxx_toolchain(
     name = "cxx",
+    # we probably need to configure *something* here but I cannot figure out what...
+    linker = "ld.lld", # doesn't help
     visibility = ["PUBLIC"],
 )
 
@@ -20,6 +22,5 @@ system_rust_toolchain(
         "prelude//cpu/constraints:arm64": "aarch64-unknown-none",
         "prelude//cpu/constraints:x86_64": "x86_64-unknown-none"
     }),
-    # rustc_flags = ["-Clinker=rust-lld"],
     visibility = ["PUBLIC"],
 )
