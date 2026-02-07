@@ -1,6 +1,6 @@
 # buck2 Rust no_std experiment
 
-This is my (so far unsuccessful) attempt to build a Rust no_std binary using `buck2`.
+This is my (so far unsuccessful) attempt to build a Rust no_std binary using `buck2`. This repo is very simple but should be enough to get a setup working that we can transfer to [k23](https://github.com/JonasKruckenberg/k23).
 
 Supported target platforms are in `/platforms` you can build them with:
 
